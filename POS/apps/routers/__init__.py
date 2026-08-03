@@ -1,0 +1,9 @@
+from apps.routers.category import router as category_router
+from apps.routers.customer import router as customer_router
+from apps.routers.payment import router as payment_router
+from apps.routers.products import router as product_router
+from apps.routers.receipt import router as receipt_router
+from apps.routers.sale import router as sale_router
+from apps.routers.sale_item import router as sale_item_router
+from apps.routers.supplier import router as supplier_router
+from apps.routers.user import router as user_router
